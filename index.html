@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Smart Outfit</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <h1>👕 Smart Outfit</h1>
+
+    <!-- الكاميرا -->
+    <video id="video" autoplay></video>
+    <button onclick="takePhoto()">📸 تصوير</button>
+
+    <!-- اختيار -->
+    <button onclick="generateOutfit()">🎲 Outfit</button>
+
+    <!-- النتيجة -->
+    <div class="outfit">
+        <img id="topImg">
+        <img id="pantsImg">
+        <img id="shoesImg">
+    </div>
+
+    <!-- الشات -->
+    <div class="chat">
+        <div id="messages"></div>
+
+        <input id="userInput" placeholder="سولني على اللباس...">
+        <button onclick="sendMessage()">📩</button>
+    </div>
+
+</div>
+
+<canvas id="canvas" style="display:none;"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+<button onclick="likeOutfit()">❤️ عجبني</button>
+<button onclick="startVoice()">🎤 تكلم</button>
+
+<p id="weatherText">🌦️ الطقس...</p>
